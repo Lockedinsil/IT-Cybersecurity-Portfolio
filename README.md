@@ -19,16 +19,9 @@ This portfolio documents my hands-on learning and projects as I work toward an I
 - Security monitoring and incident investigation
 
 ## Projects
-### 1. Windows Troubleshooting Lab
+### 1. Harborview Daily Labs 
 Completed hands-on troubleshooting exercise. Documentation coming soon.
 
-### 2. Network Troubleshooting
-Planned project.
-
-### 3. Active Directory Lab
-Planned project.
-
-### 4. Cybersecurity Monitoring Lab
 Planned project.
 
 ## Portfolio Goals
